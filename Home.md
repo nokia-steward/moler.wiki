@@ -29,6 +29,7 @@ Up in layers means less code to write for the price of less freedom.
 [[https://github.com/nokia/moler/blob/master/images/moler_layer1.png|alt=moler_layer1]]
 * External-IO-connection just passes bytes
 * Moler's connection perform encoding/decoding and dispatching to multiple observers doing "parallel" observation
+[[https://github.com/nokia/moler/blob/master/images/moler_connection_as_dispatcher.png|alt=moler_connection_as_dispatcher]]
 
 _Mole icon made from [Icon Fonts](http://www.onlinewebfonts.com/icon) is licensed by CC BY 3.0_
 
