@@ -30,6 +30,8 @@ Up in layers means less code to write for the price of less freedom.
 * External-IO-connection just passes bytes
 * Moler's connection perform encoding/decoding and dispatching to multiple observers doing "parallel" observation
 
+_Mole icon made from [Icon Fonts](http://www.onlinewebfonts.com/icon) is licensed by CC BY 3.0_
+
 ### Layer 2 - just use it
 This layer introduces concept of runners - entities that are used internally by connection observers to realize "background run".
 [[https://github.com/nokia/moler/blob/master/images/moler_layer2.png|alt=moler_layer2]]
