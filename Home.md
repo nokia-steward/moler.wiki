@@ -33,6 +33,17 @@ Up in layers means less code to write for the price of less freedom.
 ### Layer 2 - just use it
 This layer introduces concept of runners - entities that are used internally by connection observers to realize "background run".
 [[https://github.com/nokia/moler/blob/master/images/moler_layer2.png|alt=moler_layer2]]
+Allows to write code like (see [layer_2 examples](https://github.com/nokia/moler/blob/master/examples/layer_2/threaded/network_down_detectors.py)):
+```python
+# using connection-observer as future:
+net_down_detector.start()
+# ...
+net_down_time = net_down_detector.await_done(timeout=10)
+
+# or using it as synchronous function
+detect_network_up = net_up_detector  # function, so we want verb to express action
+net_up_time = detect_network_up()
+```
 Concurrency here is used for two purposes:
 1. background run of commands/connection-observers
 2. self-running connections - after they are open they can read data as it comes (not delayed by lack of control)
