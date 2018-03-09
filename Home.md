@@ -57,6 +57,7 @@ External I/O variants are:
 [[https://github.com/nokia/moler/blob/master/images/ext_IO_variants.png|alt=ext_IO_variants]]
 
 ### Layer 3 - configurable choice
+[[https://github.com/nokia/moler/blob/master/images/moler_layer3.png|alt=moler_layer3]]
 User will select concurrency/IO via configuration.
 
 Choice is done on background via configuration. This alows to write code like 
@@ -68,6 +69,7 @@ and thats it!!! Why should user bother if it is asyncio-TCP or Twisted-TCP?
 Configuration may be done by python code or read from config files.
 
 ### Layer 4 - autodetected variants
+[[https://github.com/nokia/moler/blob/master/images/moler_layer4.png|alt=moler_layer4]]
 Modules for selecting configuration (concurrency/IO variants) based on software available on given machine. 
 
 Like: "asyncio only if you have Python3".
