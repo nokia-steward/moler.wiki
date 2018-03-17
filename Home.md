@@ -31,7 +31,7 @@ Up in layers means less code to write for the price of less freedom.
 * Moler's connection perform encoding/decoding and dispatching to multiple observers doing "parallel" observation
 [[https://github.com/nokia/moler/blob/master/images/moler_connection_as_dispatcher.png|alt=moler_connection_as_dispatcher]]
 
-_Mole icon made from [Icon Fonts](http://www.onlinewebfonts.com/icon) is licensed by CC BY 3.0_
+_[Mole icon](https://www.onlinewebfonts.com/icon/73383) made from [Icon Fonts](http://www.onlinewebfonts.com/icon) is licensed by CC BY 3.0_
 
 ### Layer 2 - just use it
 This layer introduces concept of runners - entities that are used internally by connection observers to realize "background run".
