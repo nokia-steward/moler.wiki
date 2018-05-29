@@ -60,11 +60,11 @@ External I/O variants are:
 [[https://github.com/nokia/moler/blob/master/images/moler_layer3.png|alt=moler_layer3]]
 User will select concurrency/IO via configuration.
 
-Choice is done on background via configuration. This alows to write code like 
+Choice is done on backend via configuration. This alows to write code like 
 ```python
 my_remote_machine = get_connection(type="tcp", host="hostname", port=87995)
 ```
-and thats it!!! Why should user bother if it is asyncio-TCP or Twisted-TCP?
+and thats it (frontend usage)!!! Why should user bother if it is asyncio-TCP or Twisted-TCP?
 
 Configuration may be done by python code or read from config files.
 
