@@ -15,7 +15,7 @@ But, at the end I want simplicity for end user. She/he should be able to just sa
 # Architecture inspirations
 As it comes to I/O I've been insiped by “bring-your-own-I/O” idea of [hyper-h2](https://hyper-h2.readthedocs.io/en/stable/basic-usage.html#i-o) and [h11](https://h11.readthedocs.io/en/latest/). This idea minimizes dependency on I/O, allows code reuse under different I/O. 
 
-As it comes to layering concept I've been inspired by Cory Benfield's [PYCON UK 2015: Simplicity Is A Feature](https://www.youtube.com/watch?v=KV9BYAdNcsw&t=1271s)
+As it comes to layering concept I've been inspired by Cory Benfield's [PYCON UK 2015: Simplicity Is A Feature](https://www.youtube.com/watch?v=KV9BYAdNcsw)
 
 However, “bring-your-own-I/O” applies only to Layer-1. Next layers introduce some implementation of I/O provided by Moler but you can also switch them to your own. That way user gains next-level-of-simplicity "no need to write I/O, take what is given".
 
