@@ -1,5 +1,18 @@
 Welcome to the moler wiki!
 
+# Moler name origin
+Name is coined by Grzegorz Latuszek with high impact of Bartosz Odziomek, Michał Ernst and Mateusz Smet.
+
+Moler comes from:
+![moler_origin](https://github.com/nokia/moler/blob/master/images/moler_origin.png)
+* **Mole** :gb:
+   * has tunnel-connections to search for data (:bug:) it is processing
+   * can detect different bugs hidden under ground
+   * **as we want this library to search/detect bugs in tested software**
+* **Moler** in spanish :es: means:
+   * grind, reduce to powder
+   * **as this library should grind tested software to find it's bugs**
+
 # Architecture - fundamental idea
 Architectural idea behind this library is separation of 3 abstractions:
 1. commands/connection-observers
